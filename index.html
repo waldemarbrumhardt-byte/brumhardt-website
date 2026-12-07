@@ -1719,7 +1719,7 @@ header.hdr{position:sticky;top:0;z-index:50;box-shadow:0 6px 24px rgba(14,16,19,
               <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
                 <a href="#kontakt" style="background: #15181C; color: #FFFFFF; padding: 14px 24px; font-weight: 600">Angebot anfragen</a>
                 <a href="#datenblatt" data-datenblatt="Prüfzellen QS" style="border: 1px solid #CEC5B2; padding: 13px 24px; font-weight: 600">Datenblatt anfordern</a>
-                <span style="display: none;"><a href="" style="padding: 13px 4px; font-weight: 600; color: #B8430A"></a></span>
+                <a href="#rb25-pruefzelle" style="padding: 13px 4px; font-weight: 600; color: #B8430A">Simulation ansehen</a>
               </div>
             </div>
           </div>
@@ -1798,6 +1798,34 @@ header.hdr{position:sticky;top:0;z-index:50;box-shadow:0 6px 24px rgba(14,16,19,
       <div style="margin-top: 56px; padding: 32px 36px; background: #15181C; color: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
         <span style="font-size: 18px; line-height: 1.5; max-width: 760px">Senden Sie uns Ihre Baugruppe und Ihre Stückzahlen. Wir zeigen Ihnen den geeigneten Automatisierungs­grad.</span>
         <a href="#kontakt" style="background: #B8430A; color: #FFFFFF; padding: 16px 28px; font-weight: 700">Anfrage senden →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="rb25-pruefzelle" style="background: #15181C; color: #FFFFFF; border-top: 1px solid #2A313B">
+    <div style="max-width: 1280px; margin: 0 auto; padding: 96px 32px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+        <div>
+          <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #FF7A1A">RB25 Prüfzelle · Simulation</span>
+          <h2 style="margin: 16px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 52px; line-height: 1.02; text-transform: uppercase">Autonome Qualitätsprüfung in der Produktionslinie</h2>
+        </div>
+        <p style="margin: 0; max-width: 480px; font-size: 18px; line-height: 1.6; color: #C9CDD2">Ein fahrerloses Transportsystem bringt den Werkstückwagen aus der Fertigung. Die 3D-Kamera erfasst alle Teile, der Roboter führt jedes Werkstück der Vergleichsmessung zu und legt Stichproben auf die Koordinatenmessmaschine. Schlechtteile werden ausgeschleust, Korrekturwerte gehen an die Bearbeitung zurück. Sämtliche Bewegungen sind aus der Kinematik des Roboters berechnet und auf Kollisionen geprüft.</p>
+      </div>
+      <figure style="margin: 0; border: 1px solid #2A313B; background: #0F1216">
+        <video id="rb25-pz-video" src="media/rb25-pruefzelle.mp4" poster="media/rb25-pruefzelle-poster.jpg" controls="" playsinline="" preload="metadata" aria-label="Simulation der RB25 Prüfzelle: Anlieferung des Werkstückwagens per fahrerlosem Transportsystem, Erkennung mit 3D-Kamera, Vergleichsmessung, Stichprobe auf der Koordinatenmessmaschine und Ausschleusen eines Schlechtteils" style="width: 100%; height: auto; display: block; aspect-ratio: 16 / 9"></video>
+        <figcaption style="padding: 14px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+          <span style="display: flex; flex-wrap: wrap; gap: 8px">
+            <button type="button" data-seek="14.8" style="min-height: 44px; padding: 10px 18px; border: 1px solid #3A424D; background: #1B1F24; color: #FFFFFF; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer">3D-Kamera · 0:15</button>
+            <button type="button" data-seek="27" style="min-height: 44px; padding: 10px 18px; border: 1px solid #3A424D; background: #1B1F24; color: #FFFFFF; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer">Vergleichsmessung · 0:27</button>
+            <button type="button" data-seek="51" style="min-height: 44px; padding: 10px 18px; border: 1px solid #3A424D; background: #1B1F24; color: #FFFFFF; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer">Stichprobe · 0:51</button>
+            <button type="button" data-seek="69.3" style="min-height: 44px; padding: 10px 18px; border: 1px solid #3A424D; background: #1B1F24; color: #FFFFFF; font: 600 15px Inter, system-ui, sans-serif; cursor: pointer">Ausschleusen · 1:09</button>
+          </span>
+          <span style="font-size: 13px; line-height: 1.5; color: #8A94A3">Simulation, Darstellung schematisch. Ca. 2 Minuten, mit Ton, Messzeiten verkürzt.</span>
+        </figcaption>
+      </figure>
+      <div style="margin-top: 48px; padding: 32px 36px; background: #1B1F24; border: 1px solid #2A313B; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+        <span style="font-size: 17px; line-height: 1.5; color: #E2E5E8; max-width: 760px">Gern simulieren wir die Prüfzelle mit Ihren Werkstücken, Prüfmerkmalen und Messmitteln, bevor eine Zelle gebaut wird.</span>
+        <a href="#kontakt" style="background: #FF7A1A; color: #141414; padding: 16px 28px; font-weight: 700">Anfrage stellen</a>
       </div>
     </div>
   </section>
