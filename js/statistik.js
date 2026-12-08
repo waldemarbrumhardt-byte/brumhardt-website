@@ -21,6 +21,7 @@
     if (href.indexOf("mailto:") === 0) track("Anfrage E-Mail", { bereich: namen[bereich] || bereich });
     else if (href.indexOf("tel:") === 0) track("Anruf", { bereich: namen[bereich] || bereich });
     else if (href.charAt(0) === "#" && namen[href.slice(1)]) track("Navigation", { ziel: namen[href.slice(1)] });
+    else if (/^[a-z0-9-]+\.html(#|$)/.test(href)) track("Navigation", { ziel: href.split("#")[0].replace(".html", "") });
   }, true);
   document.addEventListener("play", function (ev) {
     var v = ev.target;
