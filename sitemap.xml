@@ -506,4 +506,32 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.brumhardt.de/es/rb-monitor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.brumhardt.de/rb-monitor.html"/>
   </url>
+  <url><loc>https://www.brumhardt.de/ki.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.brumhardt.de/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.brumhardt.de/en/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.brumhardt.de/fr/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.brumhardt.de/es/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.brumhardt.de/ki.html"/>
+  </url>
+  <url><loc>https://www.brumhardt.de/en/ki.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.brumhardt.de/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.brumhardt.de/en/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.brumhardt.de/fr/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.brumhardt.de/es/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.brumhardt.de/ki.html"/>
+  </url>
+  <url><loc>https://www.brumhardt.de/fr/ki.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.brumhardt.de/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.brumhardt.de/en/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.brumhardt.de/fr/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.brumhardt.de/es/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.brumhardt.de/ki.html"/>
+  </url>
+  <url><loc>https://www.brumhardt.de/es/ki.html</loc><lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.brumhardt.de/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.brumhardt.de/en/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.brumhardt.de/fr/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.brumhardt.de/es/ki.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.brumhardt.de/ki.html"/>
+  </url>
 </urlset>
